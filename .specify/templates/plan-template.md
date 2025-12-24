@@ -31,7 +31,12 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+1. **Correctness Over Cleverness**: Implementation must prioritize readable and maintainable code over complex or clever solutions.
+2. **Explicit Is Better Than Implicit**: All task states, menu options, and program flow must be clearly visible and understandable.
+3. **Fail Gracefully**: All user inputs must be validated to prevent crashes; errors must be explained in plain language.
+4. **Single Responsibility**: Each function must have a single, well-defined purpose.
+5. **User Clarity Is Sacred**: The user must always understand what the program is doing and what input is expected.
+6. **Extensibility Without Speculation**: Code structure must allow for future features without implementing unnecessary functionality.
 
 ## Project Structure
 

@@ -208,3 +208,10 @@ Wait for consent; never auto-create ADRs. Group related decisions (stacks, authe
 
 ## Code Standards
 See `.specify/memory/constitution.md` for code quality, testing, performance, security, and architecture principles.
+
+## Active Technologies
+- Python 3.x (as specified in constitution) + Python standard library only (as specified in constitution) (001-todo-crud-operations)
+- In-memory only, no external storage (as specified in constitution) (001-todo-crud-operations)
+
+## Recent Changes
+- 001-todo-crud-operations: Added Python 3.x (as specified in constitution) + Python standard library only (as specified in constitution)
